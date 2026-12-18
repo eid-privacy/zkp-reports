@@ -1,5 +1,8 @@
 # ZKP Reports
 
+> [!WARNING]
+> This repository has been archived. It is read-only and no longer maintained.
+
 Reports and drafts written during the Innosuisse grant 101.292 IP-ICT -
 _Secure and Privacy-Preserving Credentials for E-ID_ - between EPFL and SICPA SA.
 
